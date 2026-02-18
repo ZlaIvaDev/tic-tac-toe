@@ -1,0 +1,47 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+:root {
+    font-size: 16px;
+}
+
+html {
+    height: 100vh;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 3fr 1fr;
+    grid-template-rows: 1fr 4fr;
+    height: 100vh;
+
+}
+
+.header-area {
+    grid-column: 1 / 4;
+    grid-row: 1 / 1;
+    background-color: rgb(17, 42, 77);
+}
+
+aside.left-one {
+    grid-column: 1;
+    grid-row: 2;
+    background-color: rgb(169, 189, 206);
+}
+aside.right-two {
+    grid-column: 3;
+    grid-row: 2;
+    background-color: rgb(114, 155, 190);
+    
+}
+
+main {
+    grid-column: 2;
+    grid-row: 2;
+
+}
