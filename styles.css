@@ -32,16 +32,53 @@ aside.left-one {
     grid-column: 1;
     grid-row: 2;
     background-color: rgb(169, 189, 206);
+    background-image: url(imgs/photo-wall-texture-pattern.jpg);
+    background-size: cover;
 }
 aside.right-two {
     grid-column: 3;
     grid-row: 2;
-    background-color: rgb(114, 155, 190);
+    background-image: url(imgs/3d-brick-wall-with-three-spotlights-shining-down.jpg);
+    background-size: cover;
     
 }
 
 main {
     grid-column: 2;
     grid-row: 2;
+    background-image: url(imgs/premium_photo-1675802518662-009a12371c27.avif);
+    background-size: cover;
 
+}
+h1 {
+    text-align: center;
+    padding: 2rem;
+    text-shadow: 4px 4px 4px rgb(153, 226, 228);
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+}
+.buttons-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+
+    height: 460px;
+    width: 460px;
+    justify-content: center;
+    margin: auto;
+    padding: 10px;
+    border: 1px solid black;
+    border-radius: 25px;
+
+    
+}
+
+.btn {
+    text-align: center;
+    font-size: 5rem;
+    font-weight: 700;
+    color: rgb(212, 19, 19);
+    border-radius: 50px;
+    opacity: .9;
+    margin: 0.25rem;
 }
