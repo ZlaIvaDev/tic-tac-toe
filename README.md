@@ -1,5 +1,8 @@
-# tic-tac-toe
-in this project i'll be making TicTacToe game using HTML/CSS and JavaScript.
+
+# TicTacToe game -> HTML/CSS and JavaScript.
+# FONTS USED: google fonts -> 'Bitcount Grid Double Ink'
+# Designed by Petr van Blokland ( all rights reserved ).
+
 ----------------------------------------------------------------------------
 new polished version, file management is bad,
 will rewrite and bundle it with webpack eventually.
