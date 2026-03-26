@@ -1,0 +1,49 @@
+
+#winner-modal {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background: rgba(97, 94, 94, 0.9);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: antiquewhite;
+    /*visibility: hidden;  REMOVE THIS LATER*/
+}
+
+.win_modal_window {
+    position: relative;
+    background-color: whitesmoke;
+    padding: 4em 2em;
+
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 40px;
+    background-color: black;
+    width: 25rem;
+    height: 15rem;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+#reset-btn {
+    padding: 0.5rem 1rem;
+
+}
+
+#reset-btn:hover {
+    background-color: aquamarine;
+    border: 1px solid whitesmoke;
+}
+
+.hide {
+    visibility: hidden;
+    opacity: 0;
+    pointer-events: none;
+}

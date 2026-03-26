@@ -1,3 +1,7 @@
+:root {
+    font-size: 16px;
+}
+
 *,
 *::before,
 *::after {
@@ -6,79 +10,169 @@
     margin: 0;
 }
 
-:root {
-    font-size: 16px;
-}
-
-html {
+body {
+    background-color: rgb(163, 200, 238);
+    width: 100vw;
     height: 100vh;
 }
 
 .grid-container {
     display: grid;
-    grid-template-columns: 1fr 3fr 1fr;
-    grid-template-rows: 1fr 4fr;
+    grid-template-columns: 1fr 2fr 1fr;
+    grid-template-rows: 1fr 6fr;
     height: 100vh;
-
-}
-
-.header-area {
-    grid-column: 1 / 4;
-    grid-row: 1 / 1;
-    background-color: rgb(17, 42, 77);
-}
-
-aside.left-one {
-    grid-column: 1;
-    grid-row: 2;
-    background-color: rgb(169, 189, 206);
-    background-image: url(imgs/photo-wall-texture-pattern.jpg);
-    background-size: cover;
-}
-aside.right-two {
-    grid-column: 3;
-    grid-row: 2;
-    background-image: url(imgs/3d-brick-wall-with-three-spotlights-shining-down.jpg);
-    background-size: cover;
-    
-}
-
-main {
-    grid-column: 2;
-    grid-row: 2;
-    background-image: url(imgs/premium_photo-1675802518662-009a12371c27.avif);
-    background-size: cover;
-
-}
-h1 {
-    text-align: center;
-    padding: 2rem;
-    text-shadow: 4px 4px 4px rgb(153, 226, 228);
-    color: rgb(0, 0, 0);
-    font-weight: bold;
-}
-.buttons-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    grid-template-rows: 1fr 1fr 1fr;
-
-    height: 460px;
-    width: 460px;
+    width: 100vw;
     justify-content: center;
-    margin: auto;
-    padding: 10px;
-    border: 1px solid black;
-    border-radius: 25px;
-
-    
+    background-color: black;
 }
 
-.btn {
+header {
+    grid-row: 1;
+    grid-column: 1 / 4;
     text-align: center;
+    background-color: black;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+
     font-size: 5rem;
-    font-weight: 700;
-    color: rgb(212, 19, 19);
-    border-radius: 50px;
-    opacity: .9;
-    margin: 0.25rem;
+
 }
+
+header, .brd {
+    font-family: "Bitcount Grid Double Ink", system-ui;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-variation-settings:
+        "slnt" 0,
+        "CRSV" 0.5,
+        "ELSH" 0,
+        "ELXP" 0,
+        "SZP1" 0,
+        "SZP2" 0,
+        "XPN1" 0,
+        "XPN2" 0,
+        "YPN1" 0,
+        "YPN2" 0;
+}
+
+.game-container {
+    width: 30rem;
+    height: 30rem;
+    /*border: 1px solid rgb(193, 160, 197);*/
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    align-self: center;
+    margin: auto;
+
+}
+.container1, .container2, .container3 {
+    display: flex;
+    flex-direction: row;
+}
+
+button.brd {
+    flex: 0 0 auto;
+    width: 9rem;
+    min-width: 9rem;
+    height: 9rem;
+    min-height: 9rem;
+    margin: 0.25rem;
+    border-radius: 1rem;
+    /*border: 2px solid rgb(70, 197, 133);*/
+    border: 2px solid rgb(193, 160, 197);
+    font-size: 4rem;
+    color: rgb(32, 32, 80);
+    background-color: rgb(19, 18, 18);
+
+
+
+}
+
+button:active {
+    border: 2px solid rgb(39, 42, 43);
+}
+
+.clicked {
+    pointer-events: none;
+}
+.rst {
+    width: 8rem;
+    min-width: 8rem;
+}
+
+/* grid area*/
+aside {
+    margin-top: 5rem;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    color: wheat;
+    background-color: black;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+
+aside.player-one-area {
+    grid-column: 1;
+}
+aside.player-two-area {
+    grid-column: 3;
+}
+
+aside > p {
+    color: aqua;
+}
+
+.neon.p2 {
+    color: #fff;
+    text-shadow: 
+    0 0 7px #fff,
+    0 0 10px #fff,
+    0 0 21px #fff,
+    0 0 42px rgb(0, 255, 255),
+    0 0 82px rgb(0, 89, 255),
+    0 0 92px rgb(0, 68, 255),
+    0 0 102px rgb(0, 89, 255),
+    0 0 151px rgb(4, 0, 255);
+}
+.neon.p1 {
+    color: #fff;
+    text-shadow: 
+    0 0 7px #fff,
+    0 0 10px #fff,
+    0 0 21px #d31515,
+    0 0 42px rgb(192, 43, 93),
+    0 0 82px rgb(255, 0, 106),
+    0 0 92px rgb(255, 0, 76),
+    0 0 102px rgb(255, 0, 76),
+    0 0 151px rgb(255, 0, 0);
+}
+.p1, .p2 {
+    font-size: 4rem;
+}
+.p1medal, .p2medal {
+    display: flex;
+}
+/*
+.neon {
+    color: #fff;
+    text-shadow: 
+    0 0 7px #fff,
+    0 0 10px #fff,
+    0 0 21px #fff,
+    0 0 42px #0fa,
+    0 0 82px #0fa,
+    0 0 92px #0fa,
+    0 0 102px #0fa,
+    0 0 151px #0fa;
+}
+
+*/

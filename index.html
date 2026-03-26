@@ -3,53 +3,83 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TicTacToe</title>
+    <title>Document</title>
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="modalni.css">
+    <link rel="stylesheet" href="winner-modal.css">
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double+Ink:wght@100..900&family=Dancing+Script:wght@400..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+    </style>
+
 </head>
 <body>
 
+    <div id="modal">
+        <div class="modal_window">
+            <h2 class="modal-intro-text">Hello, i'd like to play a game!</h2>
+            <div class="player-input">
+
+                <div class="player-one">
+                    <label for="">player one</label>
+                    <input type="text" class="pone">
+                </div>
+                <div class="player-two">
+                    <label for="">player two</label>
+                    <input type="text" class="ptwo">
+                </div>
+                <button id="submit">SUBMIT</button>
+                    
+            </div>
+        </div>
+    </div>
+
+    <div id="winner-modal" class="hide">
+        <div class="win_modal_window">
+            <h2 class="message">Game Over!</h2>
+            <h2 class="game-state-message"></h2>
+            <button id="reset-btn">OK</button>
+        </div>
+    </div>
+
+
     <div class="grid-container">
+        <header class="neon-header">Let's Play Tic-Tac-Toe!</header>
 
-        <header class="header-area">
-            <h2>Player One</h2>
-            <button class="gameone">ONE</button>
-            <title>
-                <p>Tic</p>
-                <p>tac</p>
-                <p>Toe</p>
-            </title>
-            <h2>Player Two</h2>
-            <button class="gametwo">TWO</button>
-        </header>
-
-        <aside class="left-one">
-            ...
+        <aside class="player-one-area">
+            <h2 class="neon p1">PLAYER ONE</h2>
+            <div class="p1medal"></div>
         </aside>
 
-        <main class="game-area">
-            <h1>ROUND 1!</h1>
-            <section class="buttons-grid">
-                <button class="top-1 btn col-1 row-1"></button>
-                <button class="top-2 btn col-2 row-1"></button>
-                <button class="top-3 btn col-3 row-1"></button>
+        <div class="game-container">
+            <div class="container1">
+                <button class="00 brd"></button>
+                <button class="01 brd"></button>
+                <button class="02 brd"></button>
+            </div>
+            <div class="container2">
+                <button class="10 brd"></button>
+                <button class="11 brd"></button>
+                <button class="12 brd"></button>
+            </div>
+            <div class="container3">
+                <button class="20 brd"></button>
+                <button class="21 brd"></button>
+                <button class="22 brd"></button>
+            </div>
+        </div>
 
-                <button class="mid-1 btn col-1 row-2"></button>
-                <button class="mid-2 btn col-2 row-2"></button>
-                <button class="mid-3 btn col-3 row-2"></button>
-
-                <button class="bottom-1 btn col-1 row-3"></button>
-                <button class="bottom-2 btn col-2 row-3"></button>
-                <button class="bottom-3 btn col-3 row-3"></button>
-            </section>
-        </main>
-
-        <aside class="right-two">
-            ...
+        <aside class="player-two-area">
+            <h2 class="neon p2">PLAYER TWO</h2>
+            <div class="p2medal"></div>
         </aside>
 
     </div>
+
     
 
+
     <script src="javascript.js"></script>
+    <script src="modaljava.js"></script>
 </body>
 </html>
